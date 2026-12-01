@@ -28,5 +28,6 @@ This repository only holds **invented sample data** to test the app. All tenders
    - Who is late on the latest bid?
    - Draft an answer for the warranty requirement from our past answers
    - ما هي البنود الخطرة في المناقصة؟
+   - Did the matrix miss any requirement? (the agent reviews every paragraph the rules did not extract and can add one after you confirm)
 
 No API keys or external services are needed. All data stays in your own Confluence and Jira.
