@@ -20,6 +20,9 @@ This repository only holds **invented sample data** to test the app. All tenders
    You get every requirement with its clause, type, owner team and internal due date, the risky clauses and a Go / No-Go score.
 5. In the same window: **Create Jira tasks**, **Publish compliance matrix**, **Draft clarification letter**.
    The matrix and the letter are created as child pages of the tender page.
+   Then open the **Second reader** tab and click **Check what the rules left out**: it lists the paragraphs that did not
+   become requirements, likely obligations first (here: clause 6.5, "Annex C form part of this specification").
+   **Add as requirement** adds it with a Jira task and refreshes the matrix page. Works with or without Rovo.
 6. In Jira open **Apps → BidPilot** to see all bids. Open a bid, pick an approver and request approval.
    A second user can approve or request changes. You cannot approve your own request (maker-checker).
 7. Optional: create the three pages from [past-answers.md](past-answers.md) in any Confluence space.
